@@ -3,8 +3,8 @@
 Authors: Dinesh Kini, Jimi Mehta, Sraddha Bhattacharjee, Sultan Singh, Saketh Oppula
 
 **Team Roles:**
-Dinesh Kini: Implementation Manager
-Jimi Mehta: Scrum Master
-Sraddha Bhattacharjee: Quality Manager
-Saketh Oppula: Design Manager
-Sultan Singh: Support Manager
+<br>Dinesh Kini: Implementation Manager
+<br>Jimi Mehta: Scrum Master
+<br>Sraddha Bhattacharjee: Quality Manager
+<br>Saketh Oppula: Design Manager
+<br>Sultan Singh: Support Manager
