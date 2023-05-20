@@ -26,6 +26,8 @@ As it is ~20 h for a 7-day period, Sprint 1 duration is 9 days, therefore ~25 ho
 
 **4. Sprint 1 Planning**
 
+**Environment setup**: Git, MySQL, IDE, JIRA 
+
 Epic1
 
 <img width="550" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/3881dc45-be5b-47a8-bce9-9a094df02577">
