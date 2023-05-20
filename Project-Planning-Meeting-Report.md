@@ -19,6 +19,17 @@ Epic1
 
 <img width="548" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/aebd8f09-5a22-4104-9dba-cfbfb7ca4b3e">
 
+Epic2
+
+<img width="541" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/05bda285-11ac-4bbf-852e-3266d34a879f">
+
+<img width="542" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/de9c80a1-fb06-4849-9114-95cbe7971091">
+
+<img width="545" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/c739cf35-68b5-4946-adb8-e52025ebe4fc">
+
+<img width="545" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/0e4e2443-2024-4d02-9f17-0e7825430565">
+
+
 
 **6. Risk Estimation**
 
