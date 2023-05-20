@@ -24,7 +24,7 @@ Sultan Singh: Support Manager
 Calculations are made based on hours required for Sprint, weekly.
 As it is ~20 h for a 7-day period, Sprint 1 duration is 9 days, therefore ~25 hours for Sprint 1.
 
-**4. Sprint Planning**
+**4. Sprint 1 Planning**
 
 Epic1
 
