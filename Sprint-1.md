@@ -27,4 +27,9 @@ GitHub Wiki 	Page Update
 The high-level goal of this project is to create a user-friendly web application for a comprehensive travel booking system that enables customers to effortlessly browse, customize, and book travel packages encompassing flights, hotels, and activities.
 
 ## User Stories:
+<img width="433" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/a397e000-e8b6-4ef8-983c-a9483d20c0bd">
+<img width="448" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/3f9a5837-267e-42d1-9135-11091981c348">
+<img width="422" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/78a23d64-0fc5-4622-ba7e-87a590081fe2">
+
+
 
