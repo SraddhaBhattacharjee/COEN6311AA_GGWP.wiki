@@ -206,5 +206,11 @@ Screenshot of Test Cases:
 <img width="910" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/4532d94a-2981-4dcd-9b65-8578fe6fc89f">
 
 
+## Sprint 1 Retrospective
 
+➔ With 16 story points, we achieved our Sprint milestone without skipping a single user story. It was determined as a result that the planning and assessment were fairly accurate.
+➔ Regular SCRUM meetings and stand-up meetings incorporating what we learned in the lecture were very helpful in achieving this objective.
+➔ We had teammates who were already familiar with the technologies used in the project, so we started off with a strong start. With the proper guidance, we completed our assigned tasks.
+➔ All of the team members benefited from the planning meeting where we acquainted ourselves with the tools prior to the start of sprint 1.
+➔ We used JIRA to manage and monitor the project's development. Knowing who was working on which job and learning about the overall progress greatly aided us. The team's cohesiveness, desire to learn new skills, tolerance for mistakes, and strong leadership were all key factors in this sprint's success.
 
