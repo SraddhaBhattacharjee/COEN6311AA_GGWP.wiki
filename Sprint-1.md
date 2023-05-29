@@ -92,13 +92,29 @@ Assign Package to Customer
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/78f1db35-95f7-4363-8769-83a2bc5fabac)
 
 Create New Package
+
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/4e24b1f0-e977-4e07-8cd1-a3ba0bf78e94)
 
 Booking History of a customer
+
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/245c4e48-c64b-4c35-9afc-84668ef40e8e)
 
 Report
+
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/6a453a13-759a-4308-89af-857543626dc6)
+
+**Database**
+ER Diagram
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/0991ed7f-3923-45ca-ae8a-cb87ea37a9cb)
+
+User Table
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/b7a21f2c-461b-48b5-a8ba-5dbbc0cdc3eb)
+
+Travel Table
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/14154882-7ef9-4267-b24d-55957f127315)
+
+Booking Table
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/1b6120ea-f856-498c-b123-a92d602036eb)
 
 
 
@@ -106,7 +122,7 @@ Spring Boot as a Backend for a Travel Booking System:
 This repository contains the source code of a travel booking system built using Spring Boot as its core backend technology. The Spring Boot based backend system provides robust, scalable, and maintainable solutions for travel booking platforms, allowing easy management of vast data sets, such as available flights, hotels, car rentals, and other travel services.
 
 System Overview:
-The travel booking system is designed to handle multiple travel-related tasks, from finding available services to handling bookings, payments, and user profiles. It is a RESTful API service using HTTP methods to manipulate data and follows a Microservices architecture to enable separate functionalities to work independently, while communicating seamlessly.
+The travel booking system is designed to handle multiple travel-related tasks, from finding available services to handling bookings, payments, and user profiles. It is a RESTful API service using HTTP methods to manipulate data and follows a Microservices architecture to enable separate functionalities to work independently while communicating seamlessly.
 
 Key Features:
 Microservice Architecture: The system follows a microservice architectural design, ensuring that each service is independently deployable, scalable, and allows for easy maintenance and upgrades.
@@ -116,9 +132,6 @@ Database Connectivity: This system uses MySQL as the primary database, owing to 
 Centralized Configuration: With Spring Cloud Config, the system allows centralized configuration, making it easier to manage environments.
 API Documentation: Postman has been incorporated to manage and test APIs, thus aiding in easier understanding and testing of the APIs.
 Docker Support: The system is Docker-ready, making it easy to containerize and deploy across various environments.
-
-
-**Frontend**
 
 This repository contains the frontend source code of our travel booking system built using React and JavaScript. The system leverages React's component-based structure and the dynamic nature of JavaScript to deliver a fast, seamless, and interactive user experience.
 
