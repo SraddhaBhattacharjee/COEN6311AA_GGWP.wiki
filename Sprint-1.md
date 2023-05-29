@@ -85,6 +85,23 @@ Login
 Home Page
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/edb3aae4-2a11-44e8-b8ef-824d0031844d)
 
+Filter Travel Package
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/810a841b-4a06-4196-9413-279b2ddae147)
+
+Assign Package to Customer
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/78f1db35-95f7-4363-8769-83a2bc5fabac)
+
+Create New Package
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/4e24b1f0-e977-4e07-8cd1-a3ba0bf78e94)
+
+Booking History of a customer
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/245c4e48-c64b-4c35-9afc-84668ef40e8e)
+
+Report
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/6a453a13-759a-4308-89af-857543626dc6)
+
+
+
 Spring Boot as a Backend for a Travel Booking System:
 This repository contains the source code of a travel booking system built using Spring Boot as its core backend technology. The Spring Boot based backend system provides robust, scalable, and maintainable solutions for travel booking platforms, allowing easy management of vast data sets, such as available flights, hotels, car rentals, and other travel services.
 
