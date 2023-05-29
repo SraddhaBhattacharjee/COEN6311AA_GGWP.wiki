@@ -68,21 +68,6 @@ We have used Jira as our Project Management tool. Jira's strengths lie in its ro
 
 **Backend**
 
-### Spring Boot as a Backend for a Travel Booking System
-This repository contains the source code of a travel booking system built using Spring Boot as its core backend technology. The Spring Boot based backend system provides robust, scalable, and maintainable solutions for travel booking platforms, allowing easy management of vast data sets, such as available flights, hotels, car rentals, and other travel services.
-
-### System Overview
-The travel booking system is designed to handle multiple travel-related tasks, from finding available services to handling bookings, payments, and user profiles. It is a RESTful API service using HTTP methods to manipulate data and follows a Microservices architecture to enable separate functionalities to work independently, while communicating seamlessly.
-
-### Key Features
-Microservice Architecture: The system follows a microservice architectural design, ensuring that each service is independently deployable, scalable, and allows for easy maintenance and upgrades.
-Spring Security: To ensure secure transactions and protect sensitive customer data, Spring Security is integrated to handle authentication and authorization.
-Spring Data JPA: To manage the database operations, we use Spring Data JPA which simplifies the data access layer by reducing the amount of boilerplate code.
-Database Connectivity: This system uses MySQL as the primary database, owing to its reliability and scalability. PostgreSQL and MongoDB options are also available.
-Centralized Configuration: With Spring Cloud Config, the system allows centralized configuration, making it easier to manage environments.
-API Documentation: Postman has been incorporated to manage and test APIs, thus aiding in easier understanding and testing of the APIs.
-Docker Support: The system is Docker-ready, making it easy to containerize and deploy across various environments.
-
 **Frontend**
 
 Landing Page
@@ -100,8 +85,22 @@ Landing Page
 <img width="890" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/5d158584-d582-47ee-8fd1-2ed1be704859">
 
 Screenshot of Test Cases:
-1.<img width="910" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/13c1abb7-1634-4c0d-9f45-cad5bdeb66dd">
+1.
+
+<img width="911" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/a524542d-a2f9-41e9-8adc-c75d00ade87f">
 
 2.
+
+<img width="910" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/5713270d-d073-4a14-98fb-7b72a29c81af">
+
+3.
+
+<img width="911" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/5fa441d3-9ccf-4e33-9db5-4b503f0b1377">
+
+4.
+
+<img width="910" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/4532d94a-2981-4dcd-9b65-8578fe6fc89f">
+
+
 
 
