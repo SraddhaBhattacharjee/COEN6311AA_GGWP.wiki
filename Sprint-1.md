@@ -65,3 +65,22 @@ We can learn a lot about the development process from GitHub. We can keep track 
 **Project Management Tool**
 
 We have used Jira as our Project Management tool. Jira's strengths lie in its robust issue tracking, Agile support, customization options, integration capabilities, collaboration features, reporting capabilities, and scalability.
+
+**Backend**
+
+**Frontend**
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/55dd5f22-f810-4ce4-84c7-828a0d28b8ed)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/25c189e2-412b-429f-ba61-2e92b6420312)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/af1cc293-0e01-4d16-8ac7-c15e4cda8a49)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/c3bc0bd2-9dbd-4386-b71b-620acae5b239)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/006138ff-08dd-4dfb-a703-4f6f8b39886e)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/9192abd3-1b72-4974-8c5f-c7a1d0c08071)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/39b4c787-03d4-43e2-8773-60a70a58e9a1)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/d3632a30-a5c5-4376-a7b5-fa215865105b)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/864d1887-b031-4c71-bd8c-6b5cdd6b591e)
+
+
+
+
+**Database**
