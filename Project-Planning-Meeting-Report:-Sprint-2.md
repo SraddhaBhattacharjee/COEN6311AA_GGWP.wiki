@@ -2,3 +2,9 @@
 
 ### Sprint 2 Timeline:
 28-05-2023 to 07-06-2023
+
+## User Stories
+
+Epic 3:
+
+<img width="455" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/cd6fa776-bf18-4db5-b410-fb61d3827405">
