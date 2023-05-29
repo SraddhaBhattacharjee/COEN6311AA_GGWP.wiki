@@ -193,7 +193,7 @@ Each class’ attributes and methods are clearly defined in the below diagram. T
 
 ## Sprint Burndown Chart
 
-![BurnDown Chart](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/99949870/44677af6-8c88-4d58-b1f7-a96086ba0f08)
+![Burndown Chart](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/99949870/921bbbb3-5862-48bd-879a-c1a0f0024227)
 
 ## Manual Tests:
 <img width="890" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/5d158584-d582-47ee-8fd1-2ed1be704859">
