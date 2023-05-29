@@ -61,3 +61,7 @@ In conclusion, Agile methodology's built-in flexibility and emphasis on visibili
 In order to facilitate efficient developer communication, we have selected GitHub as our version control system. Developers may quickly share their code with others and commit their modifications by utilizing GitHub, providing easy access and collaboration.
 The ability for both frontend and backend developers to work separately on their respective areas without worrying about how to share their code modifications with others is a key benefit of using GitHub. Each developer can upload modifications to GitHub, which streamlines cooperation and allows for seamless integration of various project components.
 We can learn a lot about the development process from GitHub. We can keep track of and see all the changes made to our codebase, which helps us comprehend how each component is doing and how long it took to create.
+
+**Project Management Tool**
+
+We have used Jira as our Project Management tool. Jira's strengths lie in its robust issue tracking, Agile support, customization options, integration capabilities, collaboration features, reporting capabilities, and scalability.
