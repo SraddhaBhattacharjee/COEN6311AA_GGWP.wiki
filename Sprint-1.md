@@ -67,7 +67,18 @@ We can learn a lot about the development process from GitHub. We can keep track 
 We have used Jira as our Project Management tool. Jira's strengths lie in its robust issue tracking, Agile support, customization options, integration capabilities, collaboration features, reporting capabilities, and scalability.
 
 **Backend**
+
+Entity Model
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/5a7f8e93-8edb-4a57-9f95-92b8dfd17596)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/d9518a47-272d-460c-bbbe-fd60e78b1cae)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/c49ecc77-c341-4566-bcce-e0f0952b1cfa)
+
+Query
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/c09169f4-5314-46b1-814a-ec1f419c44f4)
+
+
 **Frontend**
+
 Landing Page
  
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/25c1405f-a6b6-407e-aa17-eefb16a1397a)
