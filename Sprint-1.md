@@ -34,9 +34,14 @@ The high-level goal of this project is to create a user-friendly web application
 
 
 ## User Stories:
-<img width="433" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/a397e000-e8b6-4ef8-983c-a9483d20c0bd">
-<img width="448" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/3f9a5837-267e-42d1-9135-11091981c348">
-<img width="422" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/78a23d64-0fc5-4622-ba7e-87a590081fe2">
+Epic 1:
+<img width="541" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/691a7475-827b-46eb-92f6-69c6f8e2688d">
+<img width="537" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/1873c8cf-af80-4937-b0b8-5835601209d3">
+
+Epic 2:
+<img width="406" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/56613a46-5a70-4fd3-a621-ad5915f9cf5e">
+<img width="409" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/2f7b644c-e62b-4504-9510-04573a89bc9d">
+
 
 JIRA Logs
 ![ggwp_coen_6311_2023-05-28_06 55pm](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/564255d2-3ad8-4756-ab80-d8007ac10910)
