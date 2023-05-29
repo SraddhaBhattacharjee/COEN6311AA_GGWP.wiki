@@ -22,6 +22,11 @@ Epic 4:
 
 <img width="676" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/2f836cdf-c5ec-4568-acb8-b4551ef8ed62">
 
+## Risk Estimation
+
+<img width="491" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/5252758d-9d0d-40ac-a553-a9402c5ddf6b">
+
+
 
 
 
