@@ -1,5 +1,7 @@
 # Project Planning Report
 
+Sprint 1 Date: 18-05-2023 to 28-05-2023
+
 **1. Sprint Planning Meeting**
 
 <img width="460" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/b51773b1-aef6-4420-9988-7459b9d26428">
