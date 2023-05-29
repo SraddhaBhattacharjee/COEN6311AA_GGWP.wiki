@@ -97,12 +97,15 @@ Login
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/b000f90a-8f6d-468d-9343-1e1ab01535e3)
 
 Home Page
+
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/edb3aae4-2a11-44e8-b8ef-824d0031844d)
 
 Filter Travel Package
+
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/810a841b-4a06-4196-9413-279b2ddae147)
 
 Assign Package to Customer
+
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/78f1db35-95f7-4363-8769-83a2bc5fabac)
 
 Create New Package
@@ -118,16 +121,21 @@ Report
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/6a453a13-759a-4308-89af-857543626dc6)
 
 **Database**
+
 ER Diagram
+
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/0991ed7f-3923-45ca-ae8a-cb87ea37a9cb)
 
 User Table
+
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/b7a21f2c-461b-48b5-a8ba-5dbbc0cdc3eb)
 
 Travel Table
+
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/14154882-7ef9-4267-b24d-55957f127315)
 
 Booking Table
+
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/1b6120ea-f856-498c-b123-a92d602036eb)
 
 
