@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* High-Level Producto Goal
+* High-Level Product Goal
 * Sprint Goal 				
 * Introduction of Team Members and Roles			
 * Meeting Logs							
