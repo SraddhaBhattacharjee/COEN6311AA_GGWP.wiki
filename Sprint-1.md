@@ -67,6 +67,23 @@ We can learn a lot about the development process from GitHub. We can keep track 
 We have used Jira as our Project Management tool. Jira's strengths lie in its robust issue tracking, Agile support, customization options, integration capabilities, collaboration features, reporting capabilities, and scalability.
 
 **Backend**
+**Frontend**
+Landing Page
+ 
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/25c1405f-a6b6-407e-aa17-eefb16a1397a)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/2bd355ff-d9fd-4007-8073-ffa12a7c334a)
+
+ 
+Signup
+ 
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/925ac4c2-9417-406c-a73e-8cfed1bceb28)
+
+Login
+ 
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/b000f90a-8f6d-468d-9343-1e1ab01535e3)
+
+Home Page
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/edb3aae4-2a11-44e8-b8ef-824d0031844d)
 
 Spring Boot as a Backend for a Travel Booking System:
 This repository contains the source code of a travel booking system built using Spring Boot as its core backend technology. The Spring Boot based backend system provides robust, scalable, and maintainable solutions for travel booking platforms, allowing easy management of vast data sets, such as available flights, hotels, car rentals, and other travel services.
