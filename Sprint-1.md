@@ -77,6 +77,9 @@ We have used Jira as our Project Management tool. Jira's strengths lie in its ro
 ## Manual Tests:
 <img width="890" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/5d158584-d582-47ee-8fd1-2ed1be704859">
 
-Screenshot of a test case:
-<img width="910" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/949f5f51-7469-4242-9f6f-532becbb15be">
+Screenshot of Test Cases:
+1.<img width="910" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/13c1abb7-1634-4c0d-9f45-cad5bdeb66dd">
+
+2.
+
 
