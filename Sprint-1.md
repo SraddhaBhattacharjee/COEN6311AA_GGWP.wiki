@@ -246,3 +246,23 @@ Screenshot of Test Cases:
 
 ➔ We used JIRA to manage and monitor the project's development. Knowing who was working on which job and learning about the overall progress greatly aided us. The team's cohesiveness, desire to learn new skills, tolerance for mistakes, and strong leadership were all key factors in this sprint's success.
 
+
+## Future Sprints
+
+For Sprint 2, we have the following goals:
+
+Agent Management:
+
+* Create a class for representing agents.
+* Implement functionality for managing agent accounts.
+* Develop classes for representing reports and notifications.
+* Implement functionality for viewing reports on bookings and revenue.
+* Implement functionality for sending notifications to customers and agents.
+
+Custom Package Creation:
+
+* Implement a user interface for selecting individual components (flights, hotels, activities) for custom packages.
+* Develop functionality for calculating the total cost of the custom package.
+* Implement storage and management of custom packages.
+
+
