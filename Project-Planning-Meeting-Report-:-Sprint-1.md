@@ -1,6 +1,7 @@
 # Project Planning Report
 
-Sprint 1 Date: 18-05-2023 to 28-05-2023
+### Sprint 1 Timeline: 
+18-05-2023 to 28-05-2023
 
 **1. Sprint Planning Meeting**
 
