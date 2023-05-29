@@ -1,6 +1,7 @@
 ## Table of Contents
 
-* High-Level Project Definition 				
+* High-Level Producto Goal
+* Sprint Goal 				
 * Introduction of Team Members and Roles			
 * Meeting Logs							
 * User Stories and Backlog					
