@@ -29,6 +29,10 @@ The high-level goal of this project is to create a user-friendly web application
 ## Team Members & Roles:
 <img width="260" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/875a3411-2e47-4766-b52f-83d0e8d9c424">
 
+## Meeting Logs:
+<img width="399" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/08d7653f-ae73-4628-b49e-3efed7b6d22b">
+
+
 ## User Stories:
 <img width="433" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/a397e000-e8b6-4ef8-983c-a9483d20c0bd">
 <img width="448" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/3f9a5837-267e-42d1-9135-11091981c348">
