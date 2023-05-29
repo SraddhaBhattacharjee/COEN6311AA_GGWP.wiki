@@ -12,7 +12,7 @@
 
 Epic 3:
 
-<img width="455" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/cd6fa776-bf18-4db5-b410-fb61d3827405">
+<img width="555" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/cd6fa776-bf18-4db5-b410-fb61d3827405">
 
 Epic 4:
 
