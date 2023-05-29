@@ -37,6 +37,7 @@ The high-level goal of this project is to create a user-friendly web application
 ### Epic 1:
 <img width="541" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/691a7475-827b-46eb-92f6-69c6f8e2688d">
 <img width="537" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/1873c8cf-af80-4937-b0b8-5835601209d3">
+
 ### Epic 2:
 <img width="406" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/56613a46-5a70-4fd3-a621-ad5915f9cf5e">
 <img width="409" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/2f7b644c-e62b-4504-9510-04573a89bc9d">
