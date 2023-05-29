@@ -7,8 +7,8 @@
 * User Stories and Backlog					
 * Project Approach and Technology				
 1. Approach - Agile methodology
-2. Version Control Software - GIT, JIRA		
-3. PM Tool
+2. Version Control Software - GIT	
+3. Project Management Tool - JIRA
 4. Backend 
 5. Frontend
 6. Database
