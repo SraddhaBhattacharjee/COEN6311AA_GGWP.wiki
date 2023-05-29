@@ -5,7 +5,7 @@
 
 ## Meeting Logs:
 
-<img width="389" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/d387309f-7db3-4e86-a80d-2cb82127f461">
+<img width="489" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/d387309f-7db3-4e86-a80d-2cb82127f461">
 
 
 ## User Stories
