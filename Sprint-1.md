@@ -86,6 +86,25 @@ Docker Support: The system is Docker-ready, making it easy to containerize and d
 
 **Frontend**
 
+This repository contains the frontend source code of our travel booking system built using React and JavaScript. The system leverages React's component-based structure and the dynamic nature of JavaScript to deliver a fast, seamless, and interactive user experience.
+
+System Overview
+The travel booking system is a single-page application (SPA) that provides users with an intuitive interface to search for flights, hotels, car rentals, and other travel-related services. It communicates with a RESTful backend API to fetch and update data, providing real-time feedback to users.
+
+Key Features
+Component-Based Structure: React's component-based architecture promotes reusability, efficiency, and maintainability. This project follows this principle, breaking down the UI into reusable components.
+
+State Management: Redux is integrated for managing application state, ensuring predictable behavior and easy testing. It helps to maintain data consistency across the system.
+
+Dynamic UI: JavaScript, coupled with React, allows for a highly dynamic and responsive user interface. It ensures a fast, efficient, and seamless user experience.
+
+Routing: The React Router library is used for managing navigation and rendering components in the application.
+
+Asynchronous API Calls: The application uses Axios for asynchronous HTTP requests to the backend. This allows for non-blocking operations and improves user experience.
+
+Styling: The system is styled using a combination of Bootstrap and custom CSS. It follows a mobile-first approach for responsiveness across different screen sizes.
+
+
 Landing Page
 
 
