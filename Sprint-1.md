@@ -180,6 +180,13 @@ Landing Page
 
 ## Class Diagram
 
+The structure and connections between the classes in an object-oriented system are shown in a class diagram. In the below class diagram, we have shown the relationship between the booking module, travel module, and user module. The associations between the module repositories are also depicted.
+![Class Diagram](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/99949870/a46e4185-4970-467b-be57-94d918d9d0c3)
+
+Each class’ attributes and methods are clearly defined in the below diagram. There is a table per class with the necessary characteristics of each class.
+![Class Diagram2 (1)](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/99949870/c0a8f230-5f54-46a5-ad93-08fa3eb3c952)
+![1 - Copy](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/99949870/7cc59b6a-7730-4c3d-a281-82dd0a354751)
+
 ## Architecture Diagram
 
 ## Sprint Burndown Chart
