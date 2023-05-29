@@ -68,13 +68,13 @@ We have used Jira as our Project Management tool. Jira's strengths lie in its ro
 
 **Backend**
 
-# Spring Boot as a Backend for a Travel Booking System
+### Spring Boot as a Backend for a Travel Booking System
 This repository contains the source code of a travel booking system built using Spring Boot as its core backend technology. The Spring Boot based backend system provides robust, scalable, and maintainable solutions for travel booking platforms, allowing easy management of vast data sets, such as available flights, hotels, car rentals, and other travel services.
 
-# System Overview
+### System Overview
 The travel booking system is designed to handle multiple travel-related tasks, from finding available services to handling bookings, payments, and user profiles. It is a RESTful API service using HTTP methods to manipulate data and follows a Microservices architecture to enable separate functionalities to work independently, while communicating seamlessly.
 
-# Key Features
+### Key Features
 Microservice Architecture: The system follows a microservice architectural design, ensuring that each service is independently deployable, scalable, and allows for easy maintenance and upgrades.
 Spring Security: To ensure secure transactions and protect sensitive customer data, Spring Security is integrated to handle authentication and authorization.
 Spring Data JPA: To manage the database operations, we use Spring Data JPA which simplifies the data access layer by reducing the amount of boilerplate code.
