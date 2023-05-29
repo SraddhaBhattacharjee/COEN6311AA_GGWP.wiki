@@ -48,5 +48,6 @@ JIRA Logs of User stories
 ![ggwp_coen_6311_2023-05-28_06 55pm](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/564255d2-3ad8-4756-ab80-d8007ac10910)
 ![ggwp_coen_6311_2023-05-28_06 56pm](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/41250046/5778f513-f664-46a6-87ce-c9ed571b6478)
 
+
 # Project Approach & Technology:
 
