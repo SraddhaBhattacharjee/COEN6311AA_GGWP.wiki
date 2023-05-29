@@ -14,13 +14,11 @@
 7. System Architecture
 8. UML Diagrams
 * Burndown Chart						
-* Manual Tests/ UAT						
-* Data Success Indicators - JIRA				
-* Timeline							
+* Manual Tests												
 * Sprint Retrospective						
-* Risks & Management					
-Sprint 1 Demo Video						
-GitHub Wiki 	Page Update			
+* Future Sprints					
+						
+			
 
 
 ## Project Goal: 
