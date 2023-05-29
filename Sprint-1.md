@@ -76,6 +76,9 @@ Entity Model
 Query
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/c09169f4-5314-46b1-814a-ec1f419c44f4)
 
+Controller
+![image](https://github.com/SraddhaBhattacharjee/COEN6311_Project/assets/17027347/27eafabf-be69-45cc-874f-7afa6b4e549d)
+
 
 **Frontend**
 
