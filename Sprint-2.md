@@ -31,5 +31,7 @@ The high-level goal of this project is to create a user-friendly web application
 
 ## User Stories for Sprint 2
 
+Epic 3
+
 <img width="666" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/186ee5c6-f517-48ef-9047-071596c2f136">
 
