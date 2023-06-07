@@ -29,3 +29,7 @@ The high-level goal of this project is to create a user-friendly web application
 ## Meeting Logs:
 <img width="575" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/907919a1-3bca-4262-b2d6-7726570be7a1">
 
+## User Stories for Sprint 2
+
+<img width="666" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/186ee5c6-f517-48ef-9047-071596c2f136">
+
