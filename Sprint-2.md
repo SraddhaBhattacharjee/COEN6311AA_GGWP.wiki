@@ -2,18 +2,23 @@
 
 * High-Level Product Goal
 * Sprint Goal 				
-* Introduction of Team Members and Roles			
 * Meeting Logs							
-* User Stories and Backlog					
-* Project Approach and Technology				
-1. Approach - Agile methodology
-2. Version Control Software - GIT	
-3. Project Management Tool - JIRA
-4. Backend 
-5. Frontend
-6. Database
-7. System Architecture
-8. UML Diagrams
+* User Stories and Backlog
+* Main Use Cases with Basic and Alternative Flows					
+* Overview of the System			
+1. Backend 
+2. Frontend
+3. Database
+* System Architecture 
+1. Functional View
+2. Deployment View
+
+* Diagrams
+1. System Context Model
+2. Use Case Diagram
+3. Wireframes for Main Use Cases
+4. Class Diagram
+
 * Burndown Chart						
 * Manual Tests												
 * Sprint Retrospective						
