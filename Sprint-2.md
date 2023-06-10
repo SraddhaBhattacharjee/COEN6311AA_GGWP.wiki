@@ -293,6 +293,8 @@ ER Diagram
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/ab1a5aff-40e3-4dcc-a5f8-10928953326e)
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/3107025b-5e3a-4cc9-b9b0-85372f4f5802)
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/59a3dfe6-efb4-4c71-be13-8eff77738843)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/ae847685-2a32-427f-9c4b-d4fa54224121)
+
 
 
 ## System Architecture
