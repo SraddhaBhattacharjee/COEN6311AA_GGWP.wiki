@@ -72,6 +72,13 @@ JIRA Logs of User stories
 
 ![E4](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/133831425/c85b5945-8bec-4871-9edc-b52faf3a76e3)
 
+##System Architecture
+
+1. Functional View
+
+2. Deployment View
+
+
 ## Diagrams
 
 1. System Context Diagram
