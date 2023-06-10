@@ -71,3 +71,22 @@ The high-level goal of this project is to create a user-friendly web application
 ![Screenshot 2023-06-07 031920](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/d22dc4db-5e96-479d-a239-a96c5e4f6754)
 
 
+## Sprint 2 Retrospective
+
+➔ With 14 story points, we achieved our Sprint milestone without skipping a single user story. It was determined as a result that the planning and assessment were fairly accurate.
+
+➔ We had no Backlogs from Sprint 1, which further contributed to us reaching our Sprint 2 goal on time.
+
+➔ Early and frequent communication among team members was facilitated by regular SCRUM sessions. Team members could discuss stuck tasks in SCRUM meetings, which helped us identify issues early and address them when they were not serious.
+
+➔ The implementation manager played a significant part in the development process. The Scrum Master and Support Manager helped with allocating tasks and time to each member. The Quality Manager coordinated between team members to ensure all deliverables were delivered on time.
+
+➔ We had teammates who were already familiar with the technologies used in the project. With the proper guidance from each other, we completed our assigned tasks.
+
+➔ All of the team members benefited from the planning meeting where we assigned ourselves tasks based on our skills.
+
+
+
+
+
+
