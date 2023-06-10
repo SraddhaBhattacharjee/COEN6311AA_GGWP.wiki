@@ -67,6 +67,7 @@ Custom Package Creation:
 <img width="666" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/73d23002-6ceb-40f1-971d-82262d579644">
 
 JIRA Logs of User stories
+
 ![E3](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/133831425/68c8f224-399d-43cb-a009-46d65d555019)
 
 ![E4](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/133831425/c85b5945-8bec-4871-9edc-b52faf3a76e3)
