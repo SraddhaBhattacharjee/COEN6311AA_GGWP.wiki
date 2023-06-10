@@ -47,7 +47,8 @@ Custom Package Creation:
 
 
 ## Meeting Logs:
-<img width="575" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/907919a1-3bca-4262-b2d6-7726570be7a1">
+<img width="571" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/4db2f1f7-52ba-494b-9cbf-08b685193dfc">
+
 
 ## Effort (Hours)
 
