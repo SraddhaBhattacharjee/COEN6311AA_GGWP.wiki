@@ -49,6 +49,11 @@ Custom Package Creation:
 ## Meeting Logs:
 <img width="575" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/907919a1-3bca-4262-b2d6-7726570be7a1">
 
+## Effort (Hours)
+
+<img width="819" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/392d17d7-e8fe-4f74-b73d-c8e32c10e285">
+
+
 ## User Stories for Sprint 2
 
 **Epic 3**
