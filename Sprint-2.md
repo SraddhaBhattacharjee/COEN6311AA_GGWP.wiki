@@ -42,24 +42,31 @@ The high-level goal of this project is to create a user-friendly web application
 
 
 ## Manual Tests:
+1.
 
 ![Screenshot 2023-06-07 031635](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/e2687a05-34fb-4420-b6d0-9fe462ccfdd2)
 
+2.
 
 ![Screenshot 2023-06-07 031904](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/ba74ae69-b879-470e-aae8-48a0594d5f1e)
 
+3.
 
 ![Screenshot 2023-06-07 031934](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/23c833b9-b91b-4f24-b320-faf88ef24741)
 
+4.
 
 ![Screenshot 2023-06-07 031948](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/46e90181-de75-42f9-a49b-b22c0ca101d8)
 
+5.
 
 ![Screenshot 2023-06-07 032001](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/93d0338c-39d7-49a3-8d74-590362fa1d34)
 
+6.
 
 ![Screenshot 2023-06-07 032014](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/c1406f0c-8f2f-4ed6-9470-e5bd65917791)
 
+7.
 
 ![Screenshot 2023-06-07 031920](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/d22dc4db-5e96-479d-a239-a96c5e4f6754)
 
