@@ -49,6 +49,10 @@ The high-level goal of this project is to create a user-friendly web application
 
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/da25151e-94fa-42df-bc26-01549db51969)
 
+2. Use Case Diagram
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/82a98391-db73-47ae-8199-69360d05d30f)
+
 3. Wireframes of Functionalities implemented
 
 ![coen_wireframe drawio](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/c0a79a95-0360-4eee-913a-cce60422589d)
