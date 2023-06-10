@@ -77,9 +77,8 @@ JIRA Logs of User stories
 1. Functional View
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/99949870/cffcfccb-1e02-4a76-a7dc-b85c981c9741)
 
-
 2. Deployment View
-
+![Untitled](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/99949870/d130364d-4398-4606-a2bb-8d161a870535)
 
 ## Diagrams
 
