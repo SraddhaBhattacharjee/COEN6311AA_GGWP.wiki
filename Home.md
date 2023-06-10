@@ -1,4 +1,4 @@
-# COEN 6311 Project:  Travel booking system "TravelSync"
+# COEN 6311 Project:  Travel booking system "Travel Agency"
 ### Team: GGWP 
 Authors: Dinesh Kini, Jimi Mehta, Sraddha Bhattacharjee, Sultan Singh, Saketh Oppula
 
