@@ -263,6 +263,30 @@ Basic Flow:
 Alternative Flow:
 None for this use case.
 
+## Backend
+
+Model
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/4c8f1dc8-0fdd-4cc5-86f5-6eb39730e033)
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/4d721afa-d849-4276-ba3f-320ea5e76dfc)
+
+Controller
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/7f564962-b156-4d59-9a15-89326cdaecd4)
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/705fb657-4eb4-4ad9-bf4b-68b8a1776515)
+
+## Database
+Travel Package
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/525ebcb9-29df-40f8-b482-bfe1d78d2a04)
+
+Flight
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/c7bfe901-9ca6-471b-a4e9-b2fdfdc09972)
+
+
+ER Diagram
+
+![dd](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/d7cbd9ce-5d30-4a1a-aad6-b994b11665f5)
+
 ## System Architecture
 
 1. Functional View
