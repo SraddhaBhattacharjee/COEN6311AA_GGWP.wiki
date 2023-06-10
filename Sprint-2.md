@@ -45,6 +45,10 @@ The high-level goal of this project is to create a user-friendly web application
 
 ## Diagrams
 
+1. System Context Diagram
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/da25151e-94fa-42df-bc26-01549db51969)
+
 3. Wireframes of Functionalities implemented
 
 ![coen_wireframe drawio](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/c0a79a95-0360-4eee-913a-cce60422589d)
