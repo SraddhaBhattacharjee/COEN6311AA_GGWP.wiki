@@ -75,10 +75,16 @@ JIRA Logs of User stories
 ## System Architecture
 
 1. Functional View
-![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/99949870/cffcfccb-1e02-4a76-a7dc-b85c981c9741)
+![Fucntional View](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/99949870/0e8e86d3-c788-4d35-8b87-9b54a06f9212)
 
 2. Deployment View
 ![Untitled](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/99949870/d130364d-4398-4606-a2bb-8d161a870535)
+
+3. Design Pattern View
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/99949870/2d1330c6-5884-4be7-af24-1d71dc69dfc0)
+
+4. Full Stack Architecture View
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/99949870/0d6d7865-9afc-4766-a065-c0d9c047193d)
 
 ## Diagrams
 
