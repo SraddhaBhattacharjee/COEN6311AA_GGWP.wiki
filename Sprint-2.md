@@ -287,6 +287,14 @@ ER Diagram
 
 ![dd](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/d7cbd9ce-5d30-4a1a-aad6-b994b11665f5)
 
+## Frontend
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/da5f8a8c-ba3f-4884-b274-7d6cc963a69d)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/646ffd33-cf79-4b28-b6e6-474a81d46716)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/ab1a5aff-40e3-4dcc-a5f8-10928953326e)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/3107025b-5e3a-4cc9-b9b0-85372f4f5802)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/59a3dfe6-efb4-4c71-be13-8eff77738843)
+
+
 ## System Architecture
 
 1. Functional View
