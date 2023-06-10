@@ -25,7 +25,7 @@
 * Sprint Retrospective						
 * Future Sprints	
 
-## Project Goal: 
+## Product Goal: 
 
 The high-level goal of this project is to create a user-friendly web application for a comprehensive travel booking system that enables customers to effortlessly browse, customize, and book travel packages encompassing flights, hotels, and activities.
 
