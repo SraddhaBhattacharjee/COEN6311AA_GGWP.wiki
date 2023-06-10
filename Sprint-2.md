@@ -105,7 +105,20 @@ The high-level goal of this project is to create a user-friendly web application
 ➔ All of the team members benefited from the planning meeting where we assigned ourselves tasks based on our skills.
 
 
+## Future Sprints
 
+* Implement Basic Payment Processing Functionality
 
+1. Integrate the selected payment processing API (e.g., STRIPE) into the system.
+2. Set up the necessary configurations and credentials for the API integration.
+3. Develop the backend logic to securely capture and store customer payment details.
+4. Implement the API calls to initiate payments and handle responses.
+5. Test the payment processing functionality with sample transactions to ensure proper integration and functionality.
 
+* User Registration and Authentication
+
+1. Implement the user registration functionality, allowing customers and agents to create new accounts.
+2. Develop the login and authentication process, including password hashing and secure session management.
+3. Implement password reset functionality with appropriate security measures, such as email verification or security questions.
+4. Test the user registration and authentication processes to ensure proper functionality and security.
 
