@@ -75,6 +75,8 @@ JIRA Logs of User stories
 ## System Architecture
 
 1. Functional View
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/99949870/cffcfccb-1e02-4a76-a7dc-b85c981c9741)
+
 
 2. Deployment View
 
