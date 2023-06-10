@@ -72,6 +72,197 @@ JIRA Logs of User stories
 
 ![E4](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/133831425/c85b5945-8bec-4871-9edc-b52faf3a76e3)
 
+## Main Use Cases with Alternative Flows:
+
+Use Case #1: Browse Available Travel Packages
+
+Basic Flow:
+1. The customer accesses the travel website.
+2. The customer navigates to the travel packages page.
+3. The system displays a list of available travel packages.
+4. The customer browses through the available travel packages.
+5. The customer selects a travel package to view detailed information.
+6. The system displays detailed information about the selected travel package.
+
+Alternative Flow:
+None for this use case.
+
+
+Use Case #2: Search for Specific Travel Packages
+
+Basic Flow:
+1. The customer accesses the travel website.
+2. The customer navigates to the search bar.
+3. The customer enters search criteria (destination, duration, price range, etc.).
+4. The system displays a list of travel packages that match the entered criteria.
+5. The customer selects a travel package to view detailed information.
+6. The system displays detailed information about the selected travel package.
+
+Alternative Flow:
+A1. If no packages match the search criteria, the system informs the customer and suggests trying different criteria.
+
+
+Use Case #3: Create New Travel Packages
+
+Basic Flow:
+1. The agent accesses the travel management system.
+2. The agent navigates to the "Create New Travel Package" section.
+3. The agent inputs the details for the new package, including flights, hotels, and activities.
+4. The agent saves the new travel package.
+5. The system confirms the creation of the new travel package and adds it to the database.
+
+Alternative Flow:
+A1. If the agent enters invalid information, the system shows an error message and prompts the agent to correct it.
+
+
+Use Case #4: Modify Existing Travel Packages
+
+Basic Flow:
+1. The agent accesses the travel management system.
+2. The agent navigates to the "Modify Travel Packages" section.
+3. The agent selects a travel package to modify.
+4. The agent updates the details of the travel package.
+5. The agent saves the modified travel package.
+6. The system confirms the modifications and updates the travel package in the database.
+
+Alternative Flow:
+A1. If the agent enters invalid information, the system shows an error message and prompts the agent to correct it.
+
+
+Use Case #5: Create a Booking
+
+Basic Flow:
+1. The customer accesses the travel website.
+2. The customer selects a travel package.
+3. The customer clicks on "Book Now" button.
+4. The system asks the customer to input necessary information for booking.
+5. The customer inputs the information and confirms the booking.
+6. The system creates the booking and sends a confirmation message to the customer.
+
+Alternative Flow:
+A1. If the customer input invalid information, the system shows an error message and asks the customer to correct it.
+
+
+Use Case #6: Modify or Cancel a Booking
+
+Basic Flow:
+1. The customer accesses the travel website.
+2. The customer navigates to their bookings.
+3. The customer selects the booking they wish to modify or cancel.
+4. The customer makes the necessary changes or clicks on "Cancel Booking".
+5. The system updates the booking information or cancels the booking and sends a confirmation message to the customer.
+
+Alternative Flow:
+A1. If the selected booking is not modifiable or cancellable due to the travel package's policy, the system informs the customer.
+
+
+Use Case #7: View and Manage Customer Bookings
+
+Basic Flow:
+1. The agent accesses the travel management system.
+2. The agent navigates to "Manage Bookings" section.
+3. The agent views the bookings and can modify or cancel them as requested.
+4. The system updates the booking information or cancels the booking and sends a confirmation message to the agent.
+
+Alternative Flow:
+None for this use case.
+
+
+Use Case #8: Generate Booking Reports
+
+Basic Flow:
+1. The agent accesses the travel management system.
+2. The agent navigates to "Reports" section.
+3. The agent selects to generate a booking report.
+4. The system generates a report displaying number of bookings, revenue, and other metrics.
+
+Alternative Flow:
+None for this use case.
+
+
+Use Case #9: Create and Manage Agent Accounts
+
+Basic Flow:
+1. The agent accesses the travel management system.
+2. The agent navigates to "Manage Agent Accounts" section.
+3. The agent creates new accounts or manages existing ones.
+4. The system updates the agent account information and confirms the changes to the agent.
+
+Alternative Flow:
+A1. If the agent inputs invalid information, the system shows an error message and asks the agent to correct it.
+
+
+Use Case #10: View Reports on Bookings and Revenue
+
+Basic Flow:
+1. The agent accesses the travel management system.
+2. The agent navigates to "Reports" section.
+3. The agent selects to generate a booking and revenue report.
+4. The system generates a report displaying booking details and revenue metrics.
+
+Alternative Flow:
+None for this use case.
+
+
+Use Case #11: Receive Notifications about Bookings and Cancellations
+
+Basic Flow:
+1. The system detects a new booking, modification, or cancellation event.
+2. The system sends a notification about the event to the agent.
+3. The agent receives and reviews the notification.
+
+Alternative Flow:
+None for this use case.
+
+
+Use Case #12: Manage Customer Accounts
+
+Basic Flow:
+1. The agent accesses the travel management system.
+2. The agent navigates to the "Manage Customer Accounts" section.
+3. The agent selects a customer account to manage.
+4. The agent updates the personal information or handles account-related requests.
+5. The system updates the customer account information and confirms the changes to the agent.
+
+Alternative Flow:
+A1. If the agent inputs invalid information, the system shows an error message and asks the agent to correct it.
+
+
+Use Case #13: Create a Custom Travel Package
+
+Basic Flow:
+1. The customer accesses the travel website.
+2. The customer navigates to the "Create Custom Package" section.
+3. The customer selects individual components (flights, hotels, activities) for the package.
+4. The system generates a summary and total cost of the custom package.
+5. The customer confirms and saves the custom package.
+
+Alternative Flow:
+A1. If the customer selects incompatible components (e.g., overlapping flight and activity times), the system shows an error and suggests changes.
+
+
+Use Case #14: View Total Cost of Custom Package
+
+Basic Flow:
+1. The customer accesses the travel website.
+2. The customer navigates to their custom package.
+3. The system displays the total cost of the custom package, including the prices of selected components and any additional fees.
+
+Alternative Flow:
+None for this use case.
+
+
+Use Case #15: Store and Manage Custom Packages
+
+Basic Flow:
+1. The agent accesses the travel management system.
+2. The agent navigates to the "Manage Custom Packages" section.
+3. The agent views and manages the custom packages created by customers.
+4. The system updates the custom package information and confirms the changes to the agent.
+
+Alternative Flow:
+None for this use case.
+
 ## System Architecture
 
 1. Functional View
