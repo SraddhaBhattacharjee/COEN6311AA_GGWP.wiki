@@ -9,6 +9,7 @@
 1. Backend 
 2. Frontend
 3. Database
+
 * System Architecture 
 1. Functional View
 2. Deployment View
@@ -41,6 +42,13 @@ The high-level goal of this project is to create a user-friendly web application
 **Epic 4**
 
 <img width="666" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/73d23002-6ceb-40f1-971d-82262d579644">
+
+## Diagrams
+
+3. Wireframes of Functionalities implemented
+
+![coen_wireframe drawio](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/c0a79a95-0360-4eee-913a-cce60422589d)
+
 
 
 ## Manual Tests:
