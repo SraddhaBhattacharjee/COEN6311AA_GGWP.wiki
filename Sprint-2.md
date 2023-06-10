@@ -1,6 +1,6 @@
 ## Table of Contents
 
-* High-Level Product Goal
+* Product Goal
 * Sprint Goal 				
 * Meeting Logs							
 * User Stories and Backlog
@@ -28,6 +28,23 @@
 ## Project Goal: 
 
 The high-level goal of this project is to create a user-friendly web application for a comprehensive travel booking system that enables customers to effortlessly browse, customize, and book travel packages encompassing flights, hotels, and activities.
+
+## Sprint Goal:
+
+Agent Management:
+
+* Create a class for representing agents.
+* Implement functionality for managing agent accounts.
+* Develop classes for representing reports and notifications.
+* Implement functionality for viewing reports on bookings and revenue.
+* Implement functionality for sending notifications to customers and agents.
+
+Custom Package Creation:
+
+* Implement a user interface for selecting individual components (flights, hotels, activities) for custom packages.
+* Develop functionality for calculating the total cost of the custom package.
+* Implement storage and management of custom packages.
+
 
 ## Meeting Logs:
 <img width="575" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/907919a1-3bca-4262-b2d6-7726570be7a1">
