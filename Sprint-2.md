@@ -64,4 +64,3 @@ The high-level goal of this project is to create a user-friendly web application
 ![Screenshot 2023-06-07 031920](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/d22dc4db-5e96-479d-a239-a96c5e4f6754)
 
 
-
