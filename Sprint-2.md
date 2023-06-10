@@ -293,6 +293,12 @@ None for this use case.
 
 ![coen_wireframe drawio](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/c0a79a95-0360-4eee-913a-cce60422589d)
 
+4. Class Diagram 
+
+
+
+## Burndown Chart
+![Burndown chart](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/99949870/afca6155-885f-4cc0-8796-6245e8fbd4e1)
 
 
 ## Manual Tests:
