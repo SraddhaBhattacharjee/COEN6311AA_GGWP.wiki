@@ -21,7 +21,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/SRADDH~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/SRADDH~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
+<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -56,7 +56,7 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
+.xl65
 	{color:#D1D5DB;
 	font-size:9.6pt;
 	font-family:"Segoe UI", sans-serif;
@@ -69,7 +69,7 @@ td
 	background:#305496;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl64
+.xl66
 	{color:#D1D5DB;
 	font-size:9.6pt;
 	font-family:"Segoe UI", sans-serif;
@@ -79,34 +79,11 @@ td
 	background:#305496;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl65
-	{color:windowtext;
-	font-size:9.6pt;
-	font-family:"Segoe UI", sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:none;
-	border-right:none;
-	border-bottom:1.0pt solid #D9D9E3;
-	border-left:1.0pt solid #D9D9E3;
-	white-space:normal;}
-.xl66
-	{color:windowtext;
-	font-size:9.6pt;
-	font-family:"Segoe UI", sans-serif;
-	mso-font-charset:0;
-	vertical-align:middle;
-	border-top:none;
-	border-right:1.0pt solid #D9D9E3;
-	border-bottom:1.0pt solid #D9D9E3;
-	border-left:1.0pt solid #D9D9E3;
-	white-space:normal;}
 .xl67
 	{color:windowtext;
 	font-size:9.6pt;
 	font-family:"Segoe UI", sans-serif;
 	mso-font-charset:0;
-	text-align:center;
 	vertical-align:middle;
 	border-top:none;
 	border-right:none;
@@ -119,9 +96,9 @@ td
 	font-family:"Segoe UI", sans-serif;
 	mso-font-charset:0;
 	vertical-align:middle;
-	border-top:1.0pt solid #D9D9E3;
+	border-top:none;
 	border-right:1.0pt solid #D9D9E3;
-	border-bottom:none;
+	border-bottom:1.0pt solid #D9D9E3;
 	border-left:1.0pt solid #D9D9E3;
 	white-space:normal;}
 .xl69
@@ -131,9 +108,9 @@ td
 	mso-font-charset:0;
 	text-align:center;
 	vertical-align:middle;
-	border-top:1.0pt solid #D9D9E3;
-	border-right:1.0pt solid #D9D9E3;
-	border-bottom:none;
+	border-top:none;
+	border-right:none;
+	border-bottom:1.0pt solid #D9D9E3;
 	border-left:1.0pt solid #D9D9E3;
 	white-space:normal;}
 .xl70
@@ -141,11 +118,10 @@ td
 	font-size:9.6pt;
 	font-family:"Segoe UI", sans-serif;
 	mso-font-charset:0;
-	text-align:center;
 	vertical-align:middle;
-	border-top:none;
+	border-top:1.0pt solid #D9D9E3;
 	border-right:1.0pt solid #D9D9E3;
-	border-bottom:1.0pt solid #D9D9E3;
+	border-bottom:none;
 	border-left:1.0pt solid #D9D9E3;
 	white-space:normal;}
 .xl71
@@ -158,9 +134,33 @@ td
 	border-top:1.0pt solid #D9D9E3;
 	border-right:1.0pt solid #D9D9E3;
 	border-bottom:none;
-	border-left:none;
+	border-left:1.0pt solid #D9D9E3;
 	white-space:normal;}
 .xl72
+	{color:windowtext;
+	font-size:9.6pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:1.0pt solid #D9D9E3;
+	border-bottom:1.0pt solid #D9D9E3;
+	border-left:1.0pt solid #D9D9E3;
+	white-space:normal;}
+.xl73
+	{color:windowtext;
+	font-size:9.6pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	border-top:1.0pt solid #D9D9E3;
+	border-right:1.0pt solid #D9D9E3;
+	border-bottom:none;
+	border-left:none;
+	white-space:normal;}
+.xl74
 	{color:windowtext;
 	font-size:9.6pt;
 	font-family:"Segoe UI", sans-serif;
@@ -173,7 +173,7 @@ td
 	border-left:none;
 	white-space:normal;}
 -->
-
+</style>
 </head>
 
 <body link="#0563C1" vlink="#954F72">
