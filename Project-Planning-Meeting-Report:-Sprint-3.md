@@ -8,9 +8,8 @@
 
 Epic 5
 
-<img width="780" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/825c83c4-acb4-45d7-a7c4-6494c3f4ed50">
-<img width="780" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/5449e68b-5aea-4e76-9176-1e71fafb9ecc">
-
+<img width="780" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/334521c1-6218-42f5-8e70-b7ba59921710">
+<img width="780" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/a1672a7d-a7c2-4bda-96d5-361f209bde4b">
 
 
 Epic 6
@@ -20,8 +19,11 @@ Epic 6
 
 ## Sprint Planning Estimates
 
+<img width="875" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/2d8a5f80-8e1a-4cb2-97c7-53e8a3294aed">
+
 
 ## Risk Estimation
 
+<img width="700" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/f3ed81d4-8c63-4d27-9ec8-2dd15c39ca23">
 
 
