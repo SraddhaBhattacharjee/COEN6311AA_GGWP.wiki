@@ -13,5 +13,10 @@ https://www.youtube.com/watch?v=LGnrq13yntk
 <img width="757" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/cbba754b-e779-4ac5-bb8c-eb0a9a5f6a5e">
 <img width="757" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/561c0a69-15ac-4def-9396-0fba4706f81f">
 
+JIRA Logs of User Stories
+![Epic 5](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/133831425/a5e6f9e0-bcce-4b40-a076-f2dac2405839)
+
+![Epic6](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/133831425/fb741ed2-063e-4b1f-8365-715bc2fba17c)
+
 
 
