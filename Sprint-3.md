@@ -16,7 +16,8 @@ https://www.youtube.com/watch?v=LGnrq13yntk
 
 ![Epic6](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/133831425/fb741ed2-063e-4b1f-8365-715bc2fba17c)
 
-* Sprint Burndown Chart
+* Sprint 3 Burndown Chart
+
 ![Burndown chart](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/99949870/9990a14c-99d5-4f6c-9a18-f639580854c5)
 
 ## Quality Attributes covered in the project
