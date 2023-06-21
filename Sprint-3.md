@@ -50,6 +50,10 @@ https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/wiki/Sprint-3/_edit
 
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/a4b8c105-78f3-4dbd-bc1f-2f952fda28e4)
 
+Stripe Payment:
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/eef361d3-d8e4-4e3d-bb5e-3806ab09744d)
+
+
 
 
 
