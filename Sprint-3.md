@@ -9,10 +9,14 @@ https://www.youtube.com/watch?v=LGnrq13yntk
 
 
 * JIRA Logs of User Stories
+Epic 5
 
-![Epic 5](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/133831425/a5e6f9e0-bcce-4b40-a076-f2dac2405839)
+![WhatsApp Image 2023-06-21 at 12 32 20](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/e4aaa5ee-df14-4874-837b-95fd51e34f59)
 
-![Epic6](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/133831425/fb741ed2-063e-4b1f-8365-715bc2fba17c)
+Epic 6
+
+![WhatsApp Image 2023-06-21 at 12 32 20](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/c997a4fc-cb3f-4c15-aabb-bff0d39ff911)
+
 
 * Sprint 3 Burndown Chart
 ![WhatsApp Image 2023-06-21 at 12 29 29](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/bc300f6b-fa65-4afb-ace4-fa3462bfcb6f)
