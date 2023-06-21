@@ -16,8 +16,22 @@ https://www.youtube.com/watch?v=LGnrq13yntk
 
 ![Epic6](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/133831425/fb741ed2-063e-4b1f-8365-715bc2fba17c)
 
+## Quality Attributes covered in the project
+
+* Modularity: The functional diagram divides the system into separate modules, each responsible for a distinct functionality. This makes the system easy to understand, maintain, and expand with new features.
+
+* Performance: Load balancing is not possible without multiple instances, but the use of efficient technologies and frameworks like React, Java Spring Boot, and SQL Server should ensure good performance. The use of a separate database server also helps ensure that database operations do not slow down the application servers.
+
+* Maintainability: As mentioned above, the modularity of the system, as represented in the functional diagram, contributes to its maintainability. Each module can be updated or fixed independently, reducing the complexity of maintenance tasks.
+
+* Security: The functional modules include dedicated modules for managing user and agent accounts, which can handle functions like access control and authentication to contribute to system security. The use of secure protocols (HTTPS, JDBC) in the deployment diagram also enhances security.
+
+* Usability: The functional diagram shows a system that is designed around the tasks that users need to perform. This user-centered design approach contributes to the usability of the system.
+
+* Availability: Although multiple instances provide higher availability, a single-instance setup can also offer good availability if properly managed. Regular backups and careful maintenance can help prevent and recover from potential downtime.
 
 ## Lessons Learnt
+
 * Importance of Agile Adoption: The challenges faced during Sprint 1 highlight the significance of embracing and adapting to Agile development practices. It may be necessary to allocate sufficient time for key Agile activities, such as scrum meetings and collaboration, to ensure effective communication and progress tracking.
 
 * Time Management and Scheduling: The short nature of the summer semester and differing work schedules were identified as challenges. This experience emphasizes the need for careful planning and realistic time management. Allocating dedicated time slots for project-related activities, such as weekend meetings, can help mitigate scheduling conflicts.
