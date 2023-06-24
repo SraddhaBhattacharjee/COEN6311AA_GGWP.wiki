@@ -173,7 +173,7 @@ Stripe Payment:
 
 ## Use Case Diagram
 
-<img width="500" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/dca1f5c8-1df4-465f-a5ae-1dcc9c2355dd">
+<img width="600" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/dca1f5c8-1df4-465f-a5ae-1dcc9c2355dd">
 
 ## Deployment Diagram
 
@@ -183,7 +183,13 @@ Stripe Payment:
 
 <img width="600" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/98d93be8-483f-405c-b80d-8f5a17f77803">
 
-## Design Pattern View
+## Full Stack Architecture 
+
+<img width="600" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/1bdc2433-04da-4cc2-8d95-3a8e0fcdbcac">
+
+## Design Pattern
+
+<img width="440" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/8c897d2d-11d7-4a85-b7df-173e0150eacb">
 
 
 
