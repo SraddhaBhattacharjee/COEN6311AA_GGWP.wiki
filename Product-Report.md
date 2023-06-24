@@ -99,5 +99,17 @@ This repository contains the frontend source code of our travel booking system b
 
 * Travel Table
 
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/becd23f6-8441-4110-b809-d68aa632b933)
+
+* User Table
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/c7abd0c8-3a47-4958-a0f5-5ae9d1d72745)
+
+* Flight Table
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/2ff41a34-606e-4a63-a194-7645d5cb88d3)
+
+
+
 
 
