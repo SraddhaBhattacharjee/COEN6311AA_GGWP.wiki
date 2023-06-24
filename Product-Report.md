@@ -157,3 +157,16 @@ Stripe Payment:
 
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/eef361d3-d8e4-4e3d-bb5e-3806ab09744d)
 
+## Class Diagram
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/5ad1cb04-a679-4697-85f8-c13e6fd927b9)
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/5e4d3aa2-0a7c-4df9-baab-cc09c989cd2e)
+
+## Classes
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/ceb58c52-1b86-4688-9aca-6f574157ea83)
+
+
+
+
