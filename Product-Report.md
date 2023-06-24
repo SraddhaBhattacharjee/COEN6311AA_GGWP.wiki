@@ -167,6 +167,24 @@ Stripe Payment:
 
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/ceb58c52-1b86-4688-9aca-6f574157ea83)
 
+## System Context Diagram
+
+<img width="500" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/f998f580-b42f-45db-b565-afcd2e14d537">
+
+## Use Case Diagram
+
+<img width="500" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/dca1f5c8-1df4-465f-a5ae-1dcc9c2355dd">
+
+## Deployment Diagram
+
+![WhatsApp Image 2023-06-20 at 23 28 27](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/ad319ac6-77d5-4669-b9c5-5dac020a3860)
+
+## Functional Diagram
+
+<img width="600" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/98d93be8-483f-405c-b80d-8f5a17f77803">
+
+## Design Pattern View
+
 
 
 
