@@ -1,10 +1,20 @@
-Link to Process Document:
+Link to Process Report: https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/wiki/Process-Report
 
-Link to Testing Document: https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/blob/main/Testing.docx
+Link to Testing Report: https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/blob/main/Testing.docx
 
-Link to Project Demo:
+Link to Project Demo Video: https://www.youtube.com/watch?v=LGnrq13yntk
 
-QR code of Process Document:
+Link to Website: https://travel-package-management.herokuapp.com/
+
+Login Details: 
+
+Agent Login: [aliceagent@gmail.com](mailto:aliceagent@gmail.com)/ aa
+Customer Login: [customer@gmail.com](mailto:customer@gmail.com)/ aa
+
+Scan QR code of Project: 
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/5c85d765-7181-4604-b6b0-aec2e70c0f1b)
+
 
 
 ## 1. Introduction
