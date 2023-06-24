@@ -51,7 +51,7 @@ We have used Jira as our Project Management tool. Jira's strengths lie in its ro
 
 This repository contains the frontend source code of our travel booking system built using React and JavaScript. The system leverages React's component-based structure and the dynamic nature of JavaScript to deliver a fast, seamless, and interactive user experience.
 
-**System Overview **: The travel booking system is a single-page application (SPA) that provides users with an intuitive interface to search for flights, hotels, car rentals, and other travel-related services. It communicates with a RESTful backend API to fetch and update data, providing real-time feedback to users.
+**System Overview: ** The travel booking system is a single-page application (SPA) that provides users with an intuitive interface to search for flights, hotels, car rentals, and other travel-related services. It communicates with a RESTful backend API to fetch and update data, providing real-time feedback to users.
 
 **Key Features Component-Based Structure:** React's component-based architecture promotes reusability, efficiency, and maintainability. This project follows this principle, breaking down the UI into reusable components.
 
