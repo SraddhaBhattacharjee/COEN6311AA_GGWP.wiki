@@ -1,3 +1,12 @@
+Link to Process Document:
+
+Link to Testing Document:
+
+Link to Project Demo:
+
+QR code of Process Document:
+
+
 ## 1. Introduction
 
 **1.1 Problem Description**
@@ -202,6 +211,10 @@ Stripe Payment:
 ## Activity Diagram
 
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/273d432e-b64c-4425-b87a-92813c955f55)
+
+## Wireframes
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/8fda394b-dd39-4e78-84f8-1c92aa43c7fc)
 
 
 
