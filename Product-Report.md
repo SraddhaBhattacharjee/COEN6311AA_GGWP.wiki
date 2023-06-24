@@ -151,6 +151,9 @@ This repository contains the frontend source code of our travel booking system b
 
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/e3919618-b60d-4890-bc89-e7bb1336fc15)
 
+Stripe Payment:
 
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/d4097e49-7d7e-4ec7-b192-584162e80736)
 
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/eef361d3-d8e4-4e3d-bb5e-3806ab09744d)
 
