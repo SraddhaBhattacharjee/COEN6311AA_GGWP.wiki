@@ -109,6 +109,47 @@ This repository contains the frontend source code of our travel booking system b
 
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/2ff41a34-606e-4a63-a194-7645d5cb88d3)
 
+## User Interface
+
+* Agent Homepage
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/8dcc5138-ca49-4176-a693-c95796fbaefd)
+
+* Booking History Page
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/328f0217-05ec-4b47-9dfc-c971e8a1b090)
+
+* Create New Package
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/a1af0589-8ee3-495c-b9de-114fac6637da)
+
+* Filter Package
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/874d5415-76f6-490c-8102-8bbf26f27641)
+
+* Flight Page
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/6d3b2937-45cc-4239-8984-73eeaf709fb8)
+
+* Login Page
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/91825239-1b37-47a6-88e5-c6214b0d3b4e)
+
+* Sign Up Page
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/eb97157a-a1f8-4235-9cfd-0c05d2d5cde8)
+
+* Revenue Page
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/aae0c66b-aabf-4635-a45c-53c03089138a)
+
+* Landing Page
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/e0f059db-8be6-4c9c-b729-0157983e857d)
+
+* Footer
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/e3919618-b60d-4890-bc89-e7bb1336fc15)
 
 
 
