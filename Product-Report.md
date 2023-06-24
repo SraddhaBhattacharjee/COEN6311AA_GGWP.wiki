@@ -189,8 +189,19 @@ Stripe Payment:
 
 ## Design Pattern
 
-<img width="440" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/8c897d2d-11d7-4a85-b7df-173e0150eacb">
+<img width="600" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/8c897d2d-11d7-4a85-b7df-173e0150eacb">
 
+## Sequence Diagrams
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/7524b1fb-ed6c-4cb0-94ce-fd272f3a1a15)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/02a60753-f60a-4887-bd5f-e8102b64b886)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/a930cbc0-e21b-4ab2-940f-0e6f9f5fdacc)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/c150ad6b-db84-45d9-8662-6921278fbe0a)
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/ea1c82e2-791e-4be9-9d56-676956ae109c)
+
+## Activity Diagram
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/273d432e-b64c-4425-b87a-92813c955f55)
 
 
 
