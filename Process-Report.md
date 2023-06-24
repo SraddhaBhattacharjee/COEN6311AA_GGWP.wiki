@@ -85,3 +85,6 @@ The main challenges we faced were the short nature of the summer semester as wel
 
 <img width="700" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/09b6887c-3797-4c37-86fe-e398ca04da15">
 
+## Sprint 3 Burndown Chart
+
+![WhatsApp Image 2023-06-21 at 12 29 29](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/bc300f6b-fa65-4afb-ace4-fa3462bfcb6f)
