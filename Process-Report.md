@@ -38,8 +38,9 @@ Due to a good planning and on time execution of tasks by the team, we did not ha
 <img width="629" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/1f1fab08-d321-497e-8fec-f82bed9c705b">
 <img width="629" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/926bfaf1-f992-4eb2-925b-9011f73e249b">
 
+## Sprint 3 Retrospective
 
-
+<img width="845" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/b05c9a70-9f69-42a8-85cb-b86c65d4cdf6">
 
 
 
