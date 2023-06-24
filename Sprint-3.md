@@ -52,6 +52,13 @@ Overall, these lessons emphasize the significance of effective communication, ti
 
 https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/wiki/Sprint-3/_edit
 
+UI:
+Revenue report:
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/e25d57ba-2119-469a-96c9-7a602f70bc08)
+Custom package:
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/16bc48d4-8f7f-4746-8d09-913ddbcc6a8c)
+
+
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/a4b8c105-78f3-4dbd-bc1f-2f952fda28e4)
 
 Stripe Payment:
