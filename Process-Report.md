@@ -42,5 +42,39 @@ Due to a good planning and on time execution of tasks by the team, we did not ha
 
 <img width="845" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/b05c9a70-9f69-42a8-85cb-b86c65d4cdf6">
 
+## Team Process
 
+* During Sprint 1, our team faced challenges in adopting Agile development practices. Since we are all working, we tried to cap our weekly scrum meeting at 15 minutes. On weekends, we connected for 1-2 hours to resolve queries and actively sharing progress updates, collaborate on documentation and design diagrams. 
+The main challenges we faced were the short nature of the summer semester as well as differing work schedules. To navigate the time constraints, we employed two key strategies: promoting clear communication among team members via Zoom and leveraging Jira as our PM tool. These approaches enabled us to stay informed about each member's tasks, avoid redundant efforts, and effectively integrate different project components. We distributed workload equitably, supported one another in adopting and utilizing various tools, and proactively addressed neglected project areas to ensure balanced progress.
+
+* For Sprint 2, During Sprint 2, we primarily worked on the project's foundation. We greatly increased the amount of code in order to better implement the product functions, which caused our actual work time to be slightly longer than our anticipated work time. We also focused on creating and perfecting design diagrams, in this sprint.
+
+* For Sprint 3, we focused on integrating the Stripe API. There was also significant documentation involved in this sprint, as compared to the previous 2 sprints. We also made a conscious decision to prioritize functionality over user experience, as we were on a time crunch.
+
+
+## Plans for Improvement
+
+* Sprint 1:
+
+**Agile adoption:** We allocated dedicated time for the team to understand and embrace Agile development practices. 
+
+**Scrum meeting duration:** Evaluated the 15-minute time cap for the weekly scrum meetings. Consider extending the duration if necessary to allow for more in-depth discussions, issue resolution, and effective communication among team members.
+
+**Work schedule coordination:** Addressed the challenge of differing work schedules by implementing flexible work arrangements or finding common time slots that accommodate everyone's availability. Encouraged transparent communication about availability and actively plan collaborative sessions accordingly.
+
+**Documentation and design collaboration:** We enhanced collaboration on documentation and design diagrams by utilizing collaborative tools like Google Docs or online whiteboards. Encouraged frequent updates, real-time collaboration, and clear version control to ensure consistent progress and alignment.
+
+* Sprint 2
+
+**Time estimation:** We analyzed the discrepancy between anticipated work time and actual work time during Sprint 2. We assessed the factors contributing to the longer work duration and refined the team's estimation techniques, considering the increased code implementation workload. Continuously learned from these experiences to improve future estimations.
+
+**Design diagram creation:** We streamlined the process of creating and perfecting design diagrams by establishing clear guidelines, templates, or best practices. Encouraged regular feedback and review sessions to ensure the accuracy, clarity, and consistency of the diagrams.
+
+* Sprint 3
+
+**Integration and documentation balance:** We reflected on the decision to prioritize functionality over user experience due to time constraints. We revisited the project scope to allow for a more balanced approach. We explored strategies to optimize development and documentation efforts simultaneously, ensuring both aspects receive adequate attention.
+
+**Stripe API integration:** We identified specific challenges faced during the integration process and addressed them proactively. We leveraged the knowledge gained from the previous sprints to streamline the integration, improve testing, and ensure a smooth implementation of the Stripe API.
+
+**Time management:** As the project progressed, we continued to refine time management strategies to effectively handle documentation requirements alongside development tasks. We allocated dedicated time for documentation, ensuring it aligned with the project timeline and overall priorities.
 
