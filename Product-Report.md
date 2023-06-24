@@ -6,7 +6,7 @@ Link to Project Demo Video: https://www.youtube.com/watch?v=LGnrq13yntk
 
 Link to Website: https://travel-package-management.herokuapp.com/
 
-Login Details: 
+**Login Details **
 
 Agent Login: [aliceagent@gmail.com](mailto:aliceagent@gmail.com)/ aa
 
