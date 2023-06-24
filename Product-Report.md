@@ -51,7 +51,7 @@ We have used Jira as our Project Management tool. Jira's strengths lie in its ro
 
 This repository contains the frontend source code of our travel booking system built using React and JavaScript. The system leverages React's component-based structure and the dynamic nature of JavaScript to deliver a fast, seamless, and interactive user experience.
 
-**System Overview: ** The travel booking system is a single-page application (SPA) that provides users with an intuitive interface to search for flights, hotels, car rentals, and other travel-related services. It communicates with a RESTful backend API to fetch and update data, providing real-time feedback to users.
+**System Overview:** The travel booking system is a single-page application (SPA) that provides users with an intuitive interface to search for flights, hotels, car rentals, and other travel-related services. It communicates with a RESTful backend API to fetch and update data, providing real-time feedback to users.
 
 **Key Features Component-Based Structure:** React's component-based architecture promotes reusability, efficiency, and maintainability. This project follows this principle, breaking down the UI into reusable components.
 
@@ -64,3 +64,28 @@ This repository contains the frontend source code of our travel booking system b
 **Asynchronous API Calls:** The application uses Axios for asynchronous HTTP requests to the backend. This allows for non-blocking operations and improves user experience.
 
 **Styling:** The system is styled using a combination of Bootstrap and custom CSS. It follows a mobile-first approach for responsiveness across different screen sizes.
+
+### Snapshots:
+
+**Frontend**
+
+* Booking Component
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/8266723c-3c39-4020-b3d6-72c522e47653)
+
+* Flight Component
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/b30583bb-391e-4567-8e97-5fbe2395720c)
+
+**Backend**
+
+*  Booking Controller
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/6e992c4f-28b5-4154-b961-82c41cb8ecf0)
+
+* Flight Controller
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/076d3135-15d9-4e0d-9772-dbdfea95bd51)
+
+
+
