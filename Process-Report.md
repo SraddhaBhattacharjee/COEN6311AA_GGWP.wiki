@@ -1,5 +1,7 @@
 Note: All added images in this document have been committed to the git repository
 
+Link to Product Report: https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/wiki/Product-Report
+
 Link to Sprint 3: https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/wiki/Sprint-3
 
 ## Sprint 3 Planning
