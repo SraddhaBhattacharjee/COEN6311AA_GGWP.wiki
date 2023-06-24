@@ -58,6 +58,13 @@ Revenue report:
 Custom package:
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/16bc48d4-8f7f-4746-8d09-913ddbcc6a8c)
 
+Backend:
+Payment Client:
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/462f824a-1a69-419b-b934-84cad7831eeb)
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/d0fc20eb-b972-4319-9b8d-05a9d3299221)
+
+
 
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/a4b8c105-78f3-4dbd-bc1f-2f952fda28e4)
 
