@@ -1,3 +1,5 @@
+Link to Sprint 3: https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/wiki/Sprint-3
+
 ## Sprint 3 Planning
 
 Scrum Planning Meeting (2 hours)
