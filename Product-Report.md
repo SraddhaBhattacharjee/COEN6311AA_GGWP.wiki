@@ -1,6 +1,6 @@
 Link to Process Document:
 
-Link to Testing Document:
+Link to Testing Document: https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/blob/main/Testing.docx
 
 Link to Project Demo:
 
