@@ -78,3 +78,10 @@ The main challenges we faced were the short nature of the summer semester as wel
 
 **Time management:** As the project progressed, we continued to refine time management strategies to effectively handle documentation requirements alongside development tasks. We allocated dedicated time for documentation, ensuring it aligned with the project timeline and overall priorities.
 
+
+## Actual Effort Logged by Team
+
+<img width="750" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/8ffadfb2-6878-4d88-bfbe-2276b9533c07">
+
+<img width="700" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/09b6887c-3797-4c37-86fe-e398ca04da15">
+
