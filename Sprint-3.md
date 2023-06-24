@@ -64,6 +64,9 @@ Payment Client:
 
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/d0fc20eb-b972-4319-9b8d-05a9d3299221)
 
+Database:
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/c021daa4-005b-4cfc-ba01-1a51c2dea5b1)
+
 
 
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/17027347/a4b8c105-78f3-4dbd-bc1f-2f952fda28e4)
