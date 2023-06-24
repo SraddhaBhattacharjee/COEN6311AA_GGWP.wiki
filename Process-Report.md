@@ -88,3 +88,17 @@ The main challenges we faced were the short nature of the summer semester as wel
 ## Sprint 3 Burndown Chart
 
 ![WhatsApp Image 2023-06-21 at 12 29 29](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/bc300f6b-fa65-4afb-ace4-fa3462bfcb6f)
+
+## Sprint Review:
+
+During Sprint 3, our team focused on integrating the Stripe API and managing significant documentation tasks. We made progress in achieving our sprint goals and accomplished several key milestones.
+
+Regarding the Stripe API integration, we successfully implemented the necessary functionalities to connect our application with Stripe's payment services. We ensured that the integration was robust, secure, and aligned with the project requirements. Through collaboration and leveraging available resources, we were able to overcome challenges and make steady progress in this area.
+
+In terms of documentation, we dedicated significant effort to create comprehensive and detailed documentation throughout the sprint. We documented the integration process & configuration details.
+
+However, we acknowledge that there were certain areas that required more attention. Due to time constraints, we made a conscious decision to prioritize functionality over user experience in this sprint. While we ensured that the core functionalities were implemented successfully, we recognize that there may be areas for improvement in terms of the overall user experience. If there was a fourth sprint, we would have allocated dedicated time to address user experience concerns.
+
+Additionally, we encountered some challenges in managing the workload and balancing the integration tasks with documentation efforts. We learned valuable lessons about time management, task prioritization, and resource allocation. 
+
+Overall, Sprint 3 was a valuable learning experience, and we made substantial progress in integrating the Stripe API and documentation tasks. We are committed to continuously improving our processes, refining our skills, and delivering high-quality results. 
