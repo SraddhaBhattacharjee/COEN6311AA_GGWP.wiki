@@ -8,3 +8,16 @@ Scrum Planning Meeting (2 hours)
 * Sultan's contribution was to add Epic 5 and 6 tasks to Jira. He provided guidance on associating individual tasks with the respective epics. 
 * Jimi focused on working on the deployment model for the project. This involved designing a systematic application deployment plan, considering security factors and version control. 
 * Sraddha worked on updating the Project Planning Meeting Page to the team's wiki, allowing easy access and collaboration on the meeting's information. * Finally, Saketh sought literature on Stripe API integration and the testing document format. 
+
+## User Stories for Sprint 3
+
+Epic 5
+
+<img width="630" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/4131336e-aef9-436f-b8ee-e0788b82d895">
+<img width="630" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/2d5d91ad-0986-47ae-a35f-11d13e6c1ecd">
+
+Epic 6
+
+<img width="630" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/013848a1-535f-4892-b928-7ae5eac26d4e">
+
+
