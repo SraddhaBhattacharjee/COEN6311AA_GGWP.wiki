@@ -20,4 +20,26 @@ Epic 6
 
 <img width="630" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/013848a1-535f-4892-b928-7ae5eac26d4e">
 
+## Hours To Be Worked By Each Member
+
+<img width="630" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/9b22ef89-4dd5-4373-aa5b-b672fdd489b1">
+
+## Sprint Backlogs
+
+Due to a good planning and on time execution of tasks by the team, we did not have any pending backlogs from previous Sprints.
+
+## Risk Planning and Management
+
+<img width="491" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/23bc1c31-688a-4f4b-a1ad-6fbac0ba4f20">
+
+## Sprint 3 Daily Scrums
+
+<img width="629" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/97a6d32d-3ab9-4b26-bee8-7bf67ad3e1dc">
+<img width="629" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/1f1fab08-d321-497e-8fec-f82bed9c705b">
+<img width="629" alt="image" src="https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/926bfaf1-f992-4eb2-925b-9011f73e249b">
+
+
+
+
+
 
