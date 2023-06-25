@@ -2,6 +2,8 @@ Link to Process Report: https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/
 
 Link to Testing Report: https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/blob/main/Testing.docx
 
+Link to Jira Homepage: https://ggwp6311.atlassian.net/jira/software/projects/GC6/boards/1/timeline
+
 Link to Project Demo Video: https://www.youtube.com/watch?v=LGnrq13yntk
 
 Link to Website: https://travel-package-management.herokuapp.com/
