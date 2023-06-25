@@ -17,14 +17,13 @@ Scan QR code of Project:
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/5c85d765-7181-4604-b6b0-aec2e70c0f1b)
 
 
+## Introduction
 
-## 1. Introduction
-
-**1.1 Problem Description**
+** Problem Description**
 
 The Concordia Travel business lacks an efficient and user-friendly system for managing travel bookings. Customers face difficulties in browsing available packages, creating custom packages, and managing their bookings. Agents also struggle to effectively manage packages, bookings, and customer accounts. There is a need for a centralized web application that streamlines the travel booking process, enhances customer experience, and improves agent productivity
 
-**1.2 Proposed Solution**
+** Proposed Solution**
 
 The proposed solution is to develop a robust and user-friendly web application for the Concordia Travel booking system. **The application will address the following challenges:**
 
@@ -255,6 +254,19 @@ Epic 6:
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/cc427d72-09a8-41a6-80ca-c605f9068b98)
 
 
+## Burn Down Charts:
+
+**Sprint 1**
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/993e15f0-c667-4381-a304-e8c2eb193f86)
+
+**Sprint 2**
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/445a1f94-0294-41d2-ab7c-a2f31aafebc4)
+
+**Sprint 3**
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/47dd4428-2d83-4fb4-8ae6-248d65259efb)
 
 
 
