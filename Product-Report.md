@@ -228,4 +228,33 @@ Stripe Payment:
 ![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/8fda394b-dd39-4e78-84f8-1c92aa43c7fc)
 
 
+## JIRA Logs:
+
+Epic 1:
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/af351568-fa97-46a6-a4f0-b96cc23806b8)
+
+Epic 2:
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/00b615f0-076d-4df0-a8d4-ccd4e69b97e2)
+
+Epic 3:
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/a2a82551-5729-4c39-871e-556d06c4cfe8)
+
+Epic 4:
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/1e919ec8-e029-4084-83c6-558279945e73)
+
+Epic 5:
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/1b2445ba-e147-4ff5-8914-327bfaca61d9)
+
+Epic 6:
+
+![image](https://github.com/SraddhaBhattacharjee/COEN6311AA_GGWP/assets/41250046/cc427d72-09a8-41a6-80ca-c605f9068b98)
+
+
+
+
 
