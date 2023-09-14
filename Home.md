@@ -8,10 +8,3 @@ Authors: Dinesh Kini, Jimi Mehta, Sraddha Bhattacharjee, Sultan Singh, Saketh Op
 <br>Sraddha Bhattacharjee: Quality Manager
 <br>Saketh Oppula: Design Manager
 <br>Sultan Singh: Support Manager
-
-`int factorial(int n) {  
- if (n <= 1)  
- return 1;  
- else  
- return (n * factorial(n ? 1));  
-} `
